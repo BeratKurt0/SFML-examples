@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="01_Dersler">
+      <UniqueIdentifier>{6c113126-aa7c-5a9d-8943-4adcade209d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Dersler\Gorseller">
+      <UniqueIdentifier>{6047cf10-2015-5326-936a-d224bbfdb04d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02_Projeler">
+      <UniqueIdentifier>{4637f2ee-6b58-5d46-9af0-4b8221bcac24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02_Projeler\Sekil_Sinifi">
+      <UniqueIdentifier>{bb6c744c-cbde-5dfa-a9e3-3d22ab443518}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02_Projeler\Tugla_Kirma">
+      <UniqueIdentifier>{a6265730-40ac-5726-a32e-c0d19c5d67e0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMakeLists.txt" />
+    <None Include="Doxyfile" />
+    <None Include="README.md" />
+    <ClCompile Include="01_Dersler\01_pencere_acma.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\02_pencere_ozellikleri.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\03_olay_yonetimi.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\04_sekiller.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\05_hareket_ve_zaman.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\06_klavye_ve_fare.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\07_metin_yazdirma.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\08_doku_ve_sprite.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\09_animasyon.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\10_donusumler.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\11_carpisma.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\12_kamera.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\13_ses.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\14_parcacik_sistemi.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\15_golgelendirici.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Dersler\16_oyun_durumlari.cpp">
+      <Filter>01_Dersler</Filter>
+    </ClCompile>
+    <Image Include="01_Dersler\Gorseller\carpisma.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\donusum_merkezi.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\durum_yigini.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\kamera.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\kare_suresi.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\koordinatlar.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\pencere_dongusu.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\ses_dalgasi.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <Image Include="01_Dersler\Gorseller\sprite_tablosu.svg">
+      <Filter>01_Dersler\Gorseller</Filter>
+    </Image>
+    <ClCompile Include="02_Projeler\pong.cpp">
+      <Filter>02_Projeler</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Projeler\sekiller_oyunu.cpp">
+      <Filter>02_Projeler</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Projeler\Sekil_Sinifi\main.cpp">
+      <Filter>02_Projeler\Sekil_Sinifi</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Projeler\Sekil_Sinifi\shape.cpp">
+      <Filter>02_Projeler\Sekil_Sinifi</Filter>
+    </ClCompile>
+    <ClInclude Include="02_Projeler\Sekil_Sinifi\shape.h">
+      <Filter>02_Projeler\Sekil_Sinifi</Filter>
+    </ClInclude>
+    <ClCompile Include="02_Projeler\Tugla_Kirma\game.cpp">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClCompile>
+    <ClInclude Include="02_Projeler\Tugla_Kirma\game.h">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClInclude>
+    <ClCompile Include="02_Projeler\Tugla_Kirma\level.cpp">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClCompile>
+    <ClInclude Include="02_Projeler\Tugla_Kirma\level.h">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClInclude>
+    <ClCompile Include="02_Projeler\Tugla_Kirma\main.cpp">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Projeler\Tugla_Kirma\sounds.cpp">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClCompile>
+    <ClInclude Include="02_Projeler\Tugla_Kirma\sounds.h">
+      <Filter>02_Projeler\Tugla_Kirma</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

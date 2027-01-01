@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Her dersi ayrı bir DLL olarak bağlar. Menü, seçilen dersin DLL'ini yükleyip
+  main() fonksiyonunu çağırır. Ders menüyle aynı süreçte çalıştığı için ders
+  dosyasına konan kesme noktaları (breakpoint) F5 ile çalışır.
+
+  Projeye eklenen her .c veya .cpp dosyası kendiliğinden yeni bir ders olur.
+  CokDosyaliKlasorler listesindeki klasörlerde ise bütün dosyalar tek programdır.
+-->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ders_menusu.c">
+      <ObjectFileName>$(IntDir)ders_menusu.obj</ObjectFileName>
+      <LinkCompiled>true</LinkCompiled>
+    </ClCompile>
+  </ItemGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+
+  <!-- Microsoft.Cpp.targets bu değeri "true" yaptığı için ondan sonra yazılır:
+       dersler menü programına bağlanmaz. -->
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <LinkCompiled>false</LinkCompiled>
+    </ClCompile>
+  </ItemDefinitionGroup>
+
+  <Target Name="DersleriBul" AfterTargets="ClCompile">
+    <ItemGroup>
+      <DersDosyasi Include="@(ClCompile)" Condition="'%(ClCompile.LinkCompiled)' != 'true' and '%(ClCompile.ExcludedFromBuild)' != 'true'">
+        <Ders>%(ClCompile.RelativeDir)%(ClCompile.Filename)</Ders>
+        <Nesne>$(IntDir)%(ClCompile.RelativeDir)%(ClCompile.Filename).obj</Nesne>
+      </DersDosyasi>
+      <DersDosyasi Condition="$(CokDosyaliKlasorler.Contains('%(RelativeDir);'))">
+        <Ders>$([System.String]::Copy('%(RelativeDir)').TrimEnd('\'))</Ders>
+      </DersDosyasi>
+    </ItemGroup>
+    <!-- Menünün okuduğu liste: ders|kaynak dosya -->
+    <WriteLinesToFile File="$(OutDir)dersler.txt" Lines="@(DersDosyasi->'%(Ders)|%(FullPath)')"
+                      Encoding="UTF-8" Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+
+  <!-- Hedef, her ders için bir kez çalışır; yalnızca değişen dersler yeniden bağlanır. -->
+  <Target Name="DersleriBagla" AfterTargets="DersleriBul" DependsOnTargets="DersleriBul"
+          Inputs="@(DersDosyasi->'%(Nesne)')" Outputs="$(OutDir)dersler\%(DersDosyasi.Ders).dll">
+    <PropertyGroup>
+      <DersYolu>$(OutDir)dersler\%(DersDosyasi.Ders)</DersYolu>
+    </PropertyGroup>
+    <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(DersYolu)'))" />
+    <Exec StandardOutputImportance="low"
+          Command="link /nologo /DLL /EXPORT:main /NOIMPLIB /NOEXP /DEBUG /INCREMENTAL:NO /MACHINE:X64 /OUT:&quot;$(DersYolu).dll&quot; @(DersDosyasi->'&quot;%(Nesne)&quot;', ' ') $(DersKutuphaneleri)" />
+  </Target>
+
+</Project>

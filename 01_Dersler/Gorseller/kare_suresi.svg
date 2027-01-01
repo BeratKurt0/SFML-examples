@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>Hız: saniyede 300 piksel</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<rect x="1" y="1" width="758" height="248" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">Hız: saniyede 300 piksel</text>
+<text xml:space="preserve" x="24" y="63" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700">Yavaş bilgisayar: 3 kare</text>
+<rect x="24" y="77" width="200" height="34" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="124" y="98.68" font-size="13" fill="#1d4ed8" text-anchor="middle" class="m">100 px</text>
+<rect x="224" y="77" width="200" height="34" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="324" y="98.68" font-size="13" fill="#1d4ed8" text-anchor="middle" class="m">100 px</text>
+<rect x="424" y="77" width="200" height="34" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="524" y="98.68" font-size="13" fill="#1d4ed8" text-anchor="middle" class="m">100 px</text>
+<path d="M24 123 L624 123" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#n)"/>
+<text xml:space="preserve" x="690" y="99" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">= 300 px</text>
+<text xml:space="preserve" x="24" y="143" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700">Hızlı bilgisayar: 6 kare</text>
+<rect x="24" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="74" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<rect x="124" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="174" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<rect x="224" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="274" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<rect x="324" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="374" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<rect x="424" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="474" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<rect x="524" y="157" width="100" height="34" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="574" y="178.68" font-size="13" fill="#15803d" text-anchor="middle" class="m">50 px</text>
+<path d="M24 203 L624 203" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#n)"/>
+<text xml:space="preserve" x="690" y="179" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">= 300 px</text>
+<text xml:space="preserve" x="324" y="232" font-size="14" fill="#6b7280" text-anchor="middle">1 saniye: kare süresi uzunsa adım büyük, kısaysa küçük; toplam yol aynı.</text>
+</svg>

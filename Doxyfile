@@ -1,0 +1,20 @@
+# Belgeleri üretmek için bu klasörde "doxygen" komutunu çalıştırın.
+# Sonuç: build/belgeler/index.html
+PROJECT_NAME           = "SFML Çalışmaları"
+OUTPUT_LANGUAGE        = Turkish
+OUTPUT_DIRECTORY       = build
+HTML_OUTPUT            = belgeler
+INPUT                  = README.md 01_Dersler 02_Projeler
+FILE_PATTERNS          = *.cpp *.h *.md
+RECURSIVE              = YES
+INPUT_ENCODING         = UTF-8
+USE_MDFILE_AS_MAINPAGE = README.md
+IMAGE_PATH             = . 01_Dersler/Gorseller
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+FULL_PATH_NAMES        = YES
+STRIP_FROM_PATH        = .
+SOURCE_BROWSER         = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES

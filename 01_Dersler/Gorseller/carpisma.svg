@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>Üç çarpışma türü</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<rect x="1" y="1" width="758" height="278" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">Üç çarpışma türü</text>
+<rect x="50" y="80" width="100" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="100" y="120.04" font-size="14" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="115" y="115" width="100" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="165" y="155.04" font-size="14" fill="#1d4ed8" text-anchor="middle">B</text>
+<rect x="115" y="115" width="35" height="35" fill="#fca5a5" stroke="#b91c1c"/>
+<text xml:space="preserve" x="132" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Kutu - kutu</text>
+<text xml:space="preserve" x="132" y="242" font-size="13" fill="#6b7280" text-anchor="middle">kesişen dikdörtgen</text>
+<circle cx="335" cy="120" r="42" fill="#dcfce7" fill-opacity=".7" stroke="#15803d" stroke-width="1.8"/>
+<circle cx="400" cy="140" r="36" fill="#dcfce7" fill-opacity=".7" stroke="#15803d" stroke-width="1.8"/>
+<path d="M335 120 L400 140" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+<text xml:space="preserve" x="372" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Daire - daire</text>
+<text xml:space="preserve" x="372" y="242" font-size="13" fill="#6b7280" text-anchor="middle" class="m">uzaklık &lt; r1 + r2</text>
+<rect x="530" y="130" width="130" height="55" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="595" y="162.54" font-size="14" fill="#b45309" text-anchor="middle">duvar</text>
+<circle cx="690" cy="105" r="42" fill="#dcfce7" fill-opacity=".6" stroke="#15803d" stroke-width="1.8"/><circle cx="660" cy="130" r="5" fill="#b91c1c"/>
+<path d="M690 105 L662 128" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#r)"/>
+<text xml:space="preserve" x="620" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Daire - kutu</text>
+<text xml:space="preserve" x="620" y="242" font-size="13" fill="#6b7280" text-anchor="middle">en yakın noktaya uzaklık &lt; r</text>
+</svg>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{833D7B55-CEBA-5C25-8641-EA26ADE1F693}</ProjectGuid>
+    <RootNamespace>SFML</RootNamespace>
+    <!-- Bütün dosyaları birlikte tek program olan klasörler -->
+    <CokDosyaliKlasorler>02_Projeler\Sekil_Sinifi\;02_Projeler\Tugla_Kirma\;</CokDosyaliKlasorler>
+  </PropertyGroup>
+
+  <Import Project="Ders_Menusu\Ders.props" />
+
+  <!-- SFML 3 başlıkları, kütüphaneleri ve programın yanında durması gereken DLL'ler -->
+  <PropertyGroup>
+    <SfmlKlasoru>$(ProjectDir)Kutuphaneler\SFML\</SfmlKlasoru>
+    <SfmlEki Condition="'$(Configuration)' == 'Debug'">-d</SfmlEki>
+    <DersKutuphaneleri>/LIBPATH:&quot;$(SfmlKlasoru)lib&quot; sfml-graphics$(SfmlEki).lib sfml-window$(SfmlEki).lib sfml-audio$(SfmlEki).lib sfml-system$(SfmlEki).lib</DersKutuphaneleri>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ExternalIncludePath>$(SfmlKlasoru)include;$(ExternalIncludePath)</ExternalIncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <!-- Kütüphanenin kendi başlıklarındaki uyarılar gösterilmez. -->
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <Target Name="SfmlKopyala" AfterTargets="Build">
+    <ItemGroup>
+      <SfmlDll Include="$(SfmlKlasoru)bin\sfml-graphics$(SfmlEki)-3.dll;$(SfmlKlasoru)bin\sfml-window$(SfmlEki)-3.dll;$(SfmlKlasoru)bin\sfml-audio$(SfmlEki)-3.dll;$(SfmlKlasoru)bin\sfml-system$(SfmlEki)-3.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SfmlDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+  <ItemGroup>
+    <ClCompile Include="01_Dersler\01_pencere_acma.cpp" />
+    <ClCompile Include="01_Dersler\02_pencere_ozellikleri.cpp" />
+    <ClCompile Include="01_Dersler\03_olay_yonetimi.cpp" />
+    <ClCompile Include="01_Dersler\04_sekiller.cpp" />
+    <ClCompile Include="01_Dersler\05_hareket_ve_zaman.cpp" />
+    <ClCompile Include="01_Dersler\06_klavye_ve_fare.cpp" />
+    <ClCompile Include="01_Dersler\07_metin_yazdirma.cpp" />
+    <ClCompile Include="01_Dersler\08_doku_ve_sprite.cpp" />
+    <ClCompile Include="01_Dersler\09_animasyon.cpp" />
+    <ClCompile Include="01_Dersler\10_donusumler.cpp" />
+    <ClCompile Include="01_Dersler\11_carpisma.cpp" />
+    <ClCompile Include="01_Dersler\12_kamera.cpp" />
+    <ClCompile Include="01_Dersler\13_ses.cpp" />
+    <ClCompile Include="01_Dersler\14_parcacik_sistemi.cpp" />
+    <ClCompile Include="01_Dersler\15_golgelendirici.cpp" />
+    <ClCompile Include="01_Dersler\16_oyun_durumlari.cpp" />
+    <ClCompile Include="02_Projeler\pong.cpp" />
+    <ClCompile Include="02_Projeler\sekiller_oyunu.cpp" />
+    <ClCompile Include="02_Projeler\Sekil_Sinifi\main.cpp" />
+    <ClCompile Include="02_Projeler\Sekil_Sinifi\shape.cpp" />
+    <ClCompile Include="02_Projeler\Tugla_Kirma\game.cpp" />
+    <ClCompile Include="02_Projeler\Tugla_Kirma\level.cpp" />
+    <ClCompile Include="02_Projeler\Tugla_Kirma\main.cpp" />
+    <ClCompile Include="02_Projeler\Tugla_Kirma\sounds.cpp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClInclude Include="02_Projeler\Sekil_Sinifi\shape.h" />
+    <ClInclude Include="02_Projeler\Tugla_Kirma\game.h" />
+    <ClInclude Include="02_Projeler\Tugla_Kirma\level.h" />
+    <ClInclude Include="02_Projeler\Tugla_Kirma\sounds.h" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Image Include="01_Dersler\Gorseller\carpisma.svg" />
+    <Image Include="01_Dersler\Gorseller\donusum_merkezi.svg" />
+    <Image Include="01_Dersler\Gorseller\durum_yigini.svg" />
+    <Image Include="01_Dersler\Gorseller\kamera.svg" />
+    <Image Include="01_Dersler\Gorseller\kare_suresi.svg" />
+    <Image Include="01_Dersler\Gorseller\koordinatlar.svg" />
+    <Image Include="01_Dersler\Gorseller\pencere_dongusu.svg" />
+    <Image Include="01_Dersler\Gorseller\ses_dalgasi.svg" />
+    <Image Include="01_Dersler\Gorseller\sprite_tablosu.svg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Text Include="CMakeLists.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Doxyfile" />
+    <None Include="README.md" />
+  </ItemGroup>
+
+  <Import Project="Ders_Menusu\Ders.targets" />
+
+</Project>

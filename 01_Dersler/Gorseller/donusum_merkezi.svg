@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>setRotation(30°): merkez nerede?</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs></defs>
+<rect x="1" y="1" width="758" height="278" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">setRotation(30°): merkez nerede?</text>
+<rect x="130" y="100" width="120" height="80" fill="none" stroke="#6b7280" stroke-dasharray="6 5" stroke-width="1.6"/>
+<rect x="130" y="100" width="120" height="80" fill="#fee2e2" fill-opacity="0.8" stroke="#b91c1c" stroke-width="2" transform="rotate(30 130 100)"/>
+<circle cx="130" cy="100" r="6" fill="#b91c1c"/>
+<text xml:space="preserve" x="190" y="262" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="700">Varsayılan: sol üst köşe</text>
+<rect x="500" y="105" width="120" height="80" fill="none" stroke="#6b7280" stroke-dasharray="6 5" stroke-width="1.6"/>
+<rect x="500" y="105" width="120" height="80" fill="#dcfce7" fill-opacity="0.8" stroke="#15803d" stroke-width="2" transform="rotate(30 560 145)"/>
+<circle cx="560" cy="145" r="6" fill="#15803d"/>
+<text xml:space="preserve" x="560" y="262" font-size="14" fill="#15803d" text-anchor="middle" font-weight="700">setOrigin(orta)</text>
+</svg>

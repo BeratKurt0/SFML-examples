@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>SFML programının ana döngüsü</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker></defs>
+<rect x="1" y="1" width="758" height="328" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">SFML programının ana döngüsü</text>
+<rect x="24" y="120" width="130" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="89" y="143.59" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Pencereyi</text>
+<text xml:space="preserve" x="89" y="162.49" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">oluştur</text>
+<rect x="204" y="120" width="150" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="279" y="144" font-size="14" fill="#b45309" text-anchor="middle" class="m" font-weight="700">window.isOpen()</text>
+<text xml:space="preserve" x="279" y="164" font-size="12" fill="#6b7280" text-anchor="middle">açık mı?</text>
+<rect x="384" y="56" width="150" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text xml:space="preserve" x="459" y="80" font-size="14" fill="#1d4ed8" text-anchor="middle" class="m" font-weight="700">pollEvent()</text>
+<text xml:space="preserve" x="459" y="100" font-size="12" fill="#6b7280" text-anchor="middle">tuş, fare, kapatma</text>
+<rect x="570" y="56" width="150" height="56" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text xml:space="preserve" x="645" y="80" font-size="14" fill="#6d28d9" text-anchor="middle" class="m" font-weight="700">clear()</text>
+<text xml:space="preserve" x="645" y="100" font-size="12" fill="#6b7280" text-anchor="middle">eski görüntüyü sil</text>
+<rect x="570" y="196" width="150" height="56" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text xml:space="preserve" x="645" y="220" font-size="14" fill="#6d28d9" text-anchor="middle" class="m" font-weight="700">draw(...)</text>
+<text xml:space="preserve" x="645" y="240" font-size="12" fill="#6b7280" text-anchor="middle">şekilleri çiz</text>
+<rect x="384" y="196" width="150" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text xml:space="preserve" x="459" y="220" font-size="14" fill="#15803d" text-anchor="middle" class="m" font-weight="700">display()</text>
+<text xml:space="preserve" x="459" y="240" font-size="12" fill="#6b7280" text-anchor="middle">ekrana yansıt</text>
+<path d="M154 148 L201 148" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M330 120 L381 92" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M534 84 L567 84" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M645 112 L645 193" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M570 224 L537 224" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M384 218 L330 179" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M279 176 L279 256" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#k)"/>
+<text xml:space="preserve" x="296" y="226" font-size="12" fill="#b91c1c" text-anchor="start">hayır</text>
+<rect x="214" y="258" width="130" height="40" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="279" y="283.04" font-size="14" fill="#1f2937" text-anchor="middle">Program biter</text>
+<text xml:space="preserve" x="330" y="100" font-size="12" fill="#15803d" text-anchor="end">evet</text>
+<text xml:space="preserve" x="560" y="306" font-size="13" fill="#6b7280" text-anchor="middle">Bu tur saniyede onlarca kez döner; her tura bir kare denir.</text>
+</svg>

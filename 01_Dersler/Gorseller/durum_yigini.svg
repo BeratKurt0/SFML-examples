@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>Olaylar yalnızca en üstteki ekrana gider</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker></defs>
+<rect x="1" y="1" width="758" height="268" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">Olaylar yalnızca en üstteki ekrana gider</text>
+<rect x="50" y="180" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="110" y="206.04" font-size="14" fill="#b45309" text-anchor="middle" font-weight="700">Menü</text>
+<text xml:space="preserve" x="110" y="248" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Açılış</text>
+<rect x="240" y="180" width="120" height="42" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="300" y="206.04" font-size="14" fill="#1f2937" text-anchor="middle">Menü</text>
+<rect x="240" y="130" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="300" y="156.04" font-size="14" fill="#b45309" text-anchor="middle" font-weight="700">Oyun</text>
+<text xml:space="preserve" x="300" y="248" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">Enter</text>
+<rect x="430" y="180" width="120" height="42" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="206.04" font-size="14" fill="#1f2937" text-anchor="middle">Menü</text>
+<rect x="430" y="130" width="120" height="42" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="156.04" font-size="14" fill="#1f2937" text-anchor="middle">Oyun</text>
+<rect x="430" y="80" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="106.04" font-size="14" fill="#b45309" text-anchor="middle" font-weight="700">Duraklatma</text>
+<text xml:space="preserve" x="490" y="248" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">P</text>
+<rect x="610" y="180" width="120" height="42" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text xml:space="preserve" x="670" y="206.04" font-size="14" fill="#1f2937" text-anchor="middle">Menü</text>
+<rect x="610" y="130" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text xml:space="preserve" x="670" y="156.04" font-size="14" fill="#b45309" text-anchor="middle" font-weight="700">Oyun</text>
+<text xml:space="preserve" x="670" y="248" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">P</text>
+<path d="M175 200 L235 200" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#b)"/>
+<path d="M365 200 L425 200" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#b)"/>
+<path d="M555 200 L605 200" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#b)"/>
+</svg>

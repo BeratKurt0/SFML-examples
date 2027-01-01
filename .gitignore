@@ -1,0 +1,14 @@
+# Derleme çıktıları ve Visual Studio önbelleği
+.vs/
+build/
+*.user
+desktop.ini
+
+# Programların kullandığı DLL'ler ve kütüphaneler depoda kalır; özgün arşiv,
+# statik kütüphaneler ve hata ayıklama dosyaları kalmaz.
+/Kutuphaneler/*.zip
+/Kutuphaneler/SFML/lib/*
+!/Kutuphaneler/SFML/lib/cmake/
+!/Kutuphaneler/SFML/lib/sfml-*.lib
+/Kutuphaneler/SFML/lib/sfml-*-s.lib
+/Kutuphaneler/SFML/lib/sfml-*-s-d.lib

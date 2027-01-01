@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>Tek doku, yan yana kareler</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs></defs>
+<rect x="1" y="1" width="758" height="238" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">Tek doku, yan yana kareler</text>
+<rect x="40" y="60" width="100" height="100" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<circle cx="90" cy="80" r="9" fill="#1f2937"/>
+<path d="M90 89 L90 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M90 98 L90 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M90 98 L90 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M90 118 L90 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M90 118 L90 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="90" y="180" font-size="14" fill="#6b7280" text-anchor="middle" class="m" font-weight="700">0</text>
+<rect x="140" y="60" width="100" height="100" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<circle cx="190" cy="80" r="9" fill="#1f2937"/>
+<path d="M190 89 L190 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M190 98 L206 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M190 98 L174 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M190 118 L206 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M190 118 L174 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="190" y="180" font-size="14" fill="#6b7280" text-anchor="middle" class="m" font-weight="700">1</text>
+<rect x="240" y="60" width="100" height="100" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="290" cy="80" r="9" fill="#1f2937"/>
+<path d="M290 89 L290 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M290 98 L314 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M290 98 L266 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M290 118 L314 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M290 118 L266 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="290" y="180" font-size="14" fill="#b45309" text-anchor="middle" class="m" font-weight="700">2</text>
+<rect x="340" y="60" width="100" height="100" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<circle cx="390" cy="80" r="9" fill="#1f2937"/>
+<path d="M390 89 L390 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M390 98 L406 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M390 98 L374 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M390 118 L406 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M390 118 L374 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="390" y="180" font-size="14" fill="#6b7280" text-anchor="middle" class="m" font-weight="700">3</text>
+<rect x="440" y="60" width="100" height="100" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<circle cx="490" cy="80" r="9" fill="#1f2937"/>
+<path d="M490 89 L490 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M490 98 L490 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M490 98 L490 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M490 118 L490 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M490 118 L490 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="490" y="180" font-size="14" fill="#6b7280" text-anchor="middle" class="m" font-weight="700">4</text>
+<rect x="540" y="60" width="100" height="100" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<circle cx="590" cy="80" r="9" fill="#1f2937"/>
+<path d="M590 89 L590 118" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M590 98 L574 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M590 98 L606 112" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M590 118 L574 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M590 118 L606 148" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text xml:space="preserve" x="590" y="180" font-size="14" fill="#6b7280" text-anchor="middle" class="m" font-weight="700">5</text>
+<text xml:space="preserve" x="380" y="215" font-size="14" fill="#b45309" text-anchor="middle">setTextureRect({2 x 100, 0}, {100, 100}) yalnızca 2. kareyi gösterir</text>
+</svg>

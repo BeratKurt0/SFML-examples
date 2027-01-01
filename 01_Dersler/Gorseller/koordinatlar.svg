@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" font-family="'Segoe UI', Arial, sans-serif">
+<title>Koordinatlar: başlangıç sol üst köşedir, y aşağı doğru artar</title>
+<style>.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<rect x="1" y="1" width="758" height="328" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+<text xml:space="preserve" x="24" y="32" font-size="17" fill="#1f2937" text-anchor="start" font-weight="700">Koordinatlar: başlangıç sol üst köşedir, y aşağı doğru artar</text>
+<rect x="60" y="76" width="380" height="220" rx="0" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M60 76 L200 76" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#r)"/>
+<text xml:space="preserve" x="212" y="68" font-size="13" fill="#b91c1c" text-anchor="middle">x artar</text>
+<path d="M60 76 L60 196" fill="none" stroke="#15803d" stroke-width="1.8" marker-end="url(#g)"/>
+<text xml:space="preserve" x="50" y="214" font-size="14" fill="#15803d" text-anchor="middle" class="m" font-weight="700">y</text>
+<text xml:space="preserve" x="56" y="66" font-size="13" fill="#1f2937" text-anchor="middle" class="m">(0, 0)</text>
+<circle cx="270" cy="190" r="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/><circle cx="270" cy="190" r="3.5" fill="#1d4ed8"/><circle cx="226" cy="146" r="3.5" fill="#b91c1c"/>
+<rect x="226" y="146" width="88" height="88" fill="none" stroke="#6b7280" stroke-dasharray="4 4"/>
+<path d="M500 150 L233 146" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#r)"/>
+<text xml:space="preserve" x="508" y="146" font-size="13" fill="#1f2937" text-anchor="start">setPosition() normalde</text>
+<text xml:space="preserve" x="508" y="164" font-size="13" fill="#1f2937" text-anchor="start">kapsayan karenin bu köşesini taşır</text>
+<path d="M500 214 L277 192" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#b)"/>
+<text xml:space="preserve" x="508" y="212" font-size="13" fill="#1d4ed8" text-anchor="start" class="m">setOrigin(getGeometricCenter())</text>
+<text xml:space="preserve" x="508" y="230" font-size="13" fill="#1f2937" text-anchor="start">yazılırsa merkezini taşır</text>
+<text xml:space="preserve" x="432" y="288" font-size="12" fill="#6b7280" text-anchor="end" class="m">(800, 600)</text>
+</svg>
